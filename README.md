@@ -41,6 +41,9 @@
   <!-- <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" height="25"/> -->
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" height="25"/>
 <!--   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" height="25"/> -->
+	<a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,dynamodb,nginx,py,kubernetes&perline=14" />
+  </a>
 </p>
 
 ### 🫟 Frontend Technologies
@@ -67,18 +70,9 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="25"/>
   <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=github-actions&logoColor=white" height="25"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="25"/>
+  <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white"  height="25"/>
+  ![GitHub Actions]()
 	<!-- Agregar Kubernetes -->
-</p>
-
-### 🔏 Security
-<p align="left">
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=json-web-tokens&logoColor=white" height="25"/>
-  <!-- <img src="https://img.shields.io/badge/OAuth2-EB5424?style=flat-square&logo=auth0&logoColor=white" height="25"/> -->
-</p>
-
-### <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px"> Graphic Design
-<p align="left">
-	<img alt="Figma" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white">
 </p>
 
 ### 💻 IDEs/Editors
