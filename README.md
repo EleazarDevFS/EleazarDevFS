@@ -42,7 +42,7 @@
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" height="25"/>
 <!--   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" height="25"/> -->
 	<a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,dynamodb,nginx,py,kubernetes&perline=14" />
+    <img src="https://skillicons.dev/icons?i=aws,py,kubernetes&perline=14" />
   </a>
 </p>
 
