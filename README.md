@@ -71,7 +71,6 @@
   <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=github-actions&logoColor=white" height="25"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="25"/>
   <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white"  height="25"/>
-  ![GitHub Actions]()
 	<!-- Agregar Kubernetes -->
 </p>
 
